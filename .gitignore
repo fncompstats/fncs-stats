@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# IDE / editor configs
+.idea/
+.vscode/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.sqlite
+
+# Data files (if they're generated or too large to version)
+data/
+docs/
+
+# Logs
+*.log
+
+# Jupyter notebooks checkpoints (if you ever add notebooks)
+.ipynb_checkpoints/
+
+# Packaging / build
+*.egg-info/
+dist/
+build/
